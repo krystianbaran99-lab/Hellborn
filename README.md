@@ -4,4 +4,4 @@ Gra akcji 2D w przeglądarce. Ojciec był demonem. Matka jest człowiekiem. Piek
 
 **Zagraj:** https://krystianbaran99-lab.github.io/Hellborn/
 
-Wersja 0.7.4. Wszystkie prawa zastrzeżone. Rzeczy z zewnątrz (litery, nagrania instrumentów) i ich licencje: [LICENCJE.md](LICENCJE.md).
+Wersja 0.7.5. Wszystkie prawa zastrzeżone. Rzeczy z zewnątrz (litery, nagrania instrumentów) i ich licencje: [LICENCJE.md](LICENCJE.md).
